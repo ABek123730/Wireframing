@@ -5,28 +5,40 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
    <link rel="stylesheet" href="style.css">
+  <link rel=''
 </head>
 <body>
+    <header>
+
+    </header>
+</body>
    <nav>
       <ul class="sidebar">
          <li onclick="hidesidebar()"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" class="bi bi-x" viewBox="0 0 16 16">
   <path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708z"/>
+           
 </svg></a></li>
-         <li><a href="index.html">Home</a></li>
-         <li><a href="about.html">About</a></li>
+        <li><a href="index.html">Home</a></li>
+         <li><a href="new.html">About</a></li>
          <li><a href="contact.html">Contact</a></li>
          <li><a href="login.html">Blog</a></li>
          <li><a href="signup.html">Page</a></li>
       </ul>
+     
       <ul>
-         <li><a href="index.html">Home</a></li>
+        <p><a href="index.html">
+        <img src="LOGO.PNG" alt="W3Schools.com"  style="float:left">
+        </a></p>
+
+        <li><a href="index.html">Home</a></li>
          <li><a href="about.html">About</a></li>
          <li><a href="contact.html">Contact</a></li>
          <li><a href="login.html">Blog</a></li>
          <li><a href="signup.html">Page</a></li>
          <li onclick="showSidebar()"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-list" viewBox="0 0 16 16">
+           
   <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"/>
 </svg></a></li>
       </ul>
@@ -41,9 +53,80 @@ function hidesidebar() {
     const sidebar = document.querySelector('.sidebar');
     sidebar.style.display = 'none';
 }
-   </script>
-   <div class="content">
-     <hr>
-   </div>
+
+      </script>
 </body>
+
+      <section class="text-center py-20 px-6 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1509440159596-024908877268?q=80&w=2070&auto=format&fit=crop');">
+          <div class="bg-black/50 rounded-lg p-10 inline-block">
+              <h1 class="text-4xl md:text-6xl text-white font-display font-bold mb-4">Welcome To Our Bakery</h1>
+              <p class="text-lg md:text-xl text-gray-200 mb-8 max-w-2xl mx-auto">This is a simple website created using HTML and CSS. </p>
+              <a href="new.html" class="bg-[#86471B] text-white font-bold py-3 px-8 rounded-full hover:bg-[#6d3915] transition-transform transform hover:scale-105 duration-300">
+                  Discover More &raquo;
+              </a>
+          </div>
+      </section>
+       </div>
+       <div class="container mt-3">
+         <div class="row row-cols-1 row-cols-md-3 g-4">
+
+           <div class="col">
+             <div class="card h-100">
+               <img src="https://static.cordonbleu.edu/Files/MediaFile/63822.jpg" class="card-img-top" alt="Card image cap">
+               <div class="card-body">
+                 <h5 class="card-title">Bread</h5>
+                 <p class="card-text">Bake and sell fresh artisan bread made with high-quality ingredients. Perfect for local markets or custom orders.</p>
+                   <a href="#" class="btn btn-primary">Discover More   </a>
+               </div>
+             </div>
+           </div>
+           <div class="col">
+             <div class="card h-100">
+               <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/0d/ea/a4/royal-artisan-bakery.jpg?w=900&h=500&s=1" class="card-img-top" alt="Card image cap">
+               <div class="card-body">
+                 <h5 class="card-title">Croissant</h5>
+                 <p class="card-text">Specialize in handcrafted croissants with crisp layers and rich flavor. A go-to treat for breakfast or dessert.</p>
+                   <a href="#" class="btn btn-primary">Discover More </a>
+               </div>
+             </div>
+           </div>
+
+           <div class="col">
+             <div class="card h-100">
+               <img src="https://www.klostermanbakery.com/wp-content/uploads/Klosterman-Baking-Company-Artisan-Bread-Product-Category5.jpg" class="card-img-top" alt="Card image cap">
+               <div class="card-body">
+                 <h5 class="card-title">Cupcake</h5>
+                 <p class="card-text">Bake handcrafted cupcakes with unique flavors and artistic frosting. Ideal for celebrations or everyday treats.</p>
+                   <a href="#" class="btn btn-primary">Discover More </a>
+               </div>
+             </div>
+           </div>
+
+         </div>
+       </div>
+
+
+      
+    </body>
+
+   <bodY>
+       <footer class="bg-light text-center text-lg-start">
+         <div class="text-center p-3" style="background-color: #86471B;">
+           © 2023 Copyright:
+           <a class="text-dark" href="https://mdbootstrap.com/">MDBootstrap.com</a>
+         </div>
+       </footer>
+   </bodY>
+<bodY>
+   <div class="container mt-3"">
+   <h3> At our bakery, we believe every bite should be memorable. That's why we handcraft all our products using the finest ingredients, traditional techniques, and a passion for quality. Whether it's a buttery croissant or a frosted cupcake, every item is made with care.</h3>
+   
+</bodY>
+      <div class="logo" 
+
+
+
+   
+   
 </html>
+      

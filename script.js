@@ -1,4 +1,15 @@
+
+function showSidebar() {
+    const sidebar = document.querySelector('.sidebar');
+    sidebar.style.display = 'flex';
+}
+
+function hidesidebar() {
+    const sidebar = document.querySelector('.sidebar');
+    sidebar.style.display = 'none';
+}
+
 function myFunction() {
-   var element = document.body;
-   element.classList.toggle("dark-mode");
+    var element = document.body;
+    element.classList.toggle("darkmode");
 }

@@ -9,7 +9,3 @@ function hidesidebar() {
     sidebar.style.display = 'none';
 }
 
-function myFunction() {
-    var element = document.body;
-    element.classList.toggle("darkmode");
-}
